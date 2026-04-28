@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMK 1 SINDANG</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+
+/* ===== WELCOME SCREEN ===== */
+.welcome{
+position:fixed;
+top:0;left:0;
+width:100%;height:100%;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.7)),
+url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+z-index:999;
+transition:0.6s;
+}
+
+.welcome-box{
+text-align:center;
+color:white;
+background:rgba(255,255,255,0.1);
+padding:40px;
+border-radius:30px;
+backdrop-filter:blur(10px);
+animation:fade 1s ease;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(30px)}
+to{opacity:1}
+}
+
+.welcome-box img{
+width:90px;
+margin-bottom:15px;
+border-radius:10px;
+}
+
+.welcome-box h1{
+font-size:2.5rem;
+font-weight:800;
+background:linear-gradient(45deg,#ffd700,#fff);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.btn{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+border-radius:30px;
+background:#f97316;
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+.btn:hover{
+background:#ea580c;
+transform:scale(1.05);
+}
+
+/* ===== MAIN ===== */
+.main{
+display:none;
+}
+
+.navbar{
+background:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+position:sticky;top:0;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:40px;
+}
+
+.nav a{
+margin:0 10px;
+text-decoration:none;
+font-weight:600;
+color:#333;
+}
+
+/* ===== HERO ===== */
+.hero{
+padding:60px;
+text-align:center;
+background:linear-gradient(120deg,#eef2ff,#fff);
+}
+
+.hero h1{
+font-size:2.2rem;
+font-weight:800;
+}
+
+/* ===== JURUSAN ===== */
+.jurusan{
+padding:50px;
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:20px;
+width:250px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+/* ===== FOOTER ===== */
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* DARK MODE */
+.dark{
+background:#0f172a;
+color:white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== WELCOME ===== -->
+<div class="welcome" id="welcome">
+
+<div class="welcome-box">
+
+<!-- LOGO (pakai gambar kamu, ganti kalau mau) -->
+<img src="https://i.imgur.com/4AiXzf8.jpeg">
+
+<h1>WELCOME</h1>
+<p>Selamat datang di Web SMK 1 Sindang</p>
+
+<button class="btn" onclick="masuk()">MASUK</button>
+
+</div>
+</div>
+
+<!-- ===== MAIN ===== -->
+<div class="main" id="main">
+
+<div class="navbar">
+<div class="logo">
+<img src="https://i.imgur.com/4AiXzf8.jpeg">
+<b>SMK 1 SINDANG</b>
+</div>
+
+<div class="nav">
+<a href="#">Beranda</a>
+<a href="#">Jurusan</a>
+<a href="#">Coding</a>
+</div>
+</div>
+
+<div class="hero">
+<h1>Belajar Masa Depan Dimulai Dari Sini 🚀</h1>
+<p>Otomotif • TKJ • TOI • Busana • Coding</p>
+</div>
+
+<div class="jurusan">
+
+<div class="card">
+<h3>TKJ</h3>
+<p>Teknik Komputer & Jaringan</p>
+</div>
+
+<div class="card">
+<h3>TKR</h3>
+<p>Teknik Kendaraan Ringan</p>
+</div>
+
+<div class="card">
+<h3>TOI</h3>
+<p>Teknik Otomasi Industri</p>
+</div>
+
+<div class="card">
+<h3>BUSANA</h3>
+<p>Desain & Fashion</p>
+</div>
+
+<div class="card">
+<h3>CODING</h3>
+<p>Belajar HTML, JS, Python</p>
+</div>
+
+</div>
+
+<footer>
+© 2025 SMK 1 SINDANG - Dibuat oleh Galang Developer
+</footer>
+
+</div>
+
+<script>
+function masuk(){
+document.getElementById("welcome").style.opacity="0";
+setTimeout(()=>{
+document.getElementById("welcome").style.display="none";
+document.getElementById("main").style.display="block";
+},500);
+}
+</script>
+
+</body>
+</html>
